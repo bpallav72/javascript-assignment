@@ -1,0 +1,23 @@
+<!-- Write a JavaScript exercise to create a variable using a user-defined name. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let varname = prompt("Enter the variable name you want to create: ")
+        let value = prompt("Enter the value for the variable:")
+
+        let obj = {}
+        obj[varname] = value
+        document.write(`The value of the variable ${varname} is: ${obj[varname]}<br><br>`)
+        document.write(JSON.stringify(obj))
+    </script>
+</body>
+
+</html>

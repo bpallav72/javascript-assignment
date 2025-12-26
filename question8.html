@@ -1,0 +1,31 @@
+<!-- Write a JavaScript program where the program takes a random integer between 1 to 10, the user is then
+prompted to input a guess number. If the user input matches with guess number, the program will
+display a message "Good Work" otherwise display a message "Not matched". -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let randomNumber = Math.floor(Math.random() * 10) + 1;
+        let userGuess = Number(prompt("Guess a nuber between 1 to 10: "))
+
+        document.write(`Random Number is : ${randomNumber} <br>`)
+        document.write(`Your Guess is : ${userGuess} <br><br>`)
+
+        if (userGuess === randomNumber) {
+            document.write("Good Work")
+        }
+        else {
+            document.write("Not Matched")
+        }
+    </script>
+</body>
+
+</html>
