@@ -1,0 +1,38 @@
+<!-- Write a JavaScript exercise to get the extension of a filename. -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <input type="file" name="file" id="input"><br><br>
+
+        <p id="output">Output will appear here</p>
+    </div>
+    <script>
+        input.addEventListener("change", () => {
+            let fileInput = document.getElementById("input");
+            let output = document.getElementById("output")
+
+            if (fileInput.files.length === 0) {
+                output.innerText = "Please select a file.";
+                return;
+            }
+
+            let file = fileInput.files[0]
+            let fileName = file.name;
+            let extension = fileName.split('.').pop();
+            output.innerHTML = `File Name: ${fileName} <br> Extension: ${extension}`
+        }
+        )
+    </script>
+
+</body>
+
+</html>
